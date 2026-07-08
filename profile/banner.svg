@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="CHQ AI Hub · Richard Chen · IBM Global GenAI SA + BD">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="CHQ AI Hub · Richard Chen · Independent AI Builder">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#03030a"/>
@@ -112,21 +112,21 @@
   </g>
 
   <!-- Main title -->
-  <text x="600" y="205" font-family="Georgia, 'Songti SC', serif" font-size="96" font-weight="700"
+  <text x="600" y="205" font-family="Georgia, 'Playfair Display', 'Songti SC', serif" font-size="96" font-weight="700"
         text-anchor="middle" fill="url(#titleGrad)" filter="url(#glow)" letter-spacing="4">
     CHQ AI HUB
   </text>
 
   <!-- Chinese tagline -->
-  <text x="600" y="248" font-family="'IBM Plex Sans SC', 'Songti SC', sans-serif" font-size="18"
+  <text x="600" y="248" font-family="'Noto Sans SC', 'Songti SC', sans-serif" font-size="18"
         text-anchor="middle" fill="#e8e8f0" letter-spacing="8" filter="url(#softGlow)">
     从战略到交付 · 从代码到讲台
   </text>
 
-  <!-- English identity -->
-  <text x="600" y="288" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12"
+  <!-- English identity — personal brand, no employer -->
+  <text x="600" y="288" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12"
         text-anchor="middle" fill="#a6c8ff" letter-spacing="6">
-    RICHARD CHEN · IBM GLOBAL GEN-AI SA + BD
+    RICHARD CHEN · 陳宏强 · INDEPENDENT AI BUILDER
   </text>
 
   <!-- Separator line -->
@@ -136,7 +136,7 @@
   </circle>
 
   <!-- Copyright -->
-  <text x="600" y="345" font-family="'IBM Plex Mono', monospace" font-size="10"
+  <text x="600" y="345" font-family="'JetBrains Mono', monospace" font-size="10"
         text-anchor="middle" fill="#8b8ba0" letter-spacing="4">
     © 2026 · ALL RIGHTS RESERVED · CHQ.AI@OUTLOOK.COM
   </text>

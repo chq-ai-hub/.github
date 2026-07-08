@@ -1,0 +1,29 @@
+# Local tooling artifacts — never publish
+.evolve/
+.assistant/
+.trajectory*
+*.trajectory
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env & secrets — never publish
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Local scratch — never publish
+scratch/
+_local/
+NOTES-private.md
