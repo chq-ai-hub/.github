@@ -5,47 +5,78 @@
 <br>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=78A9FF&center=true&vCenter=true&width=680&lines=AI+architecture+%C2%B7+strategy+meets+delivery;Agentic+systems+%C2%B7+context+engineering+%C2%B7+MCP;Teaching+%C2%B7+workshops+%C2%B7+executive+briefings;Personal+brand+%C2%B7+built+for+the+long+horizon" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1000&color=78A9FF&center=true&vCenter=true&width=740&lines=Enterprise+Gen-AI+Solutions+Architect;Business+Development+%C2%B7+deal+shaping+%C2%B7+partner+strategy;Product+Delivery+%C2%B7+team+leadership+%C2%B7+ship+the+thing;Strategic+advisory+%C2%B7+C-suite+briefings+%C2%B7+era+analysis;Teaching+%C2%B7+curriculum+%C2%B7+workshops+%C2%B7+executive+education;Builder+%C2%B7+real+code+%C2%B7+single-file+tools+%C2%B7+opinionated+design" alt="typing" />
 </a>
 
 <br><br>
 
 [![Email](https://img.shields.io/badge/chq.ai%40outlook.com-0F62FE?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:chq.ai@outlook.com)
-[![Role](https://img.shields.io/badge/Independent_AI_Builder-6b21a8?style=for-the-badge)](#)
+[![Role](https://img.shields.io/badge/Enterprise_Gen--AI_·_Architect_×_BD_×_PD-6b21a8?style=for-the-badge)](#-six-capabilities)
 [![Copyright](https://img.shields.io/badge/©_2026_Richard_Chen-6b7280?style=for-the-badge)](#-license-policy)
 
 </div>
 
 ---
 
-## 🧭 &nbsp; Focus Areas
+## 🧭 &nbsp; Six Capabilities
+
+<div align="center">
+
+*A hexagon shape · six mutually-reinforcing dimensions · not one specialty*
+*六边形能力 · 六个互相加成的维度 · 不是单一角色*
+
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🏛️ &nbsp; AI Architecture
-Multi-agent systems · retrieval + context engineering · **MCP** (Model Context Protocol) · agentic patterns. Design that survives production.
+### 🏛️ &nbsp; Architecture
+**Enterprise Gen-AI · 企业级 AI 架构**
+Multi-agent systems · **MCP** (Model Context Protocol) · retrieval + context engineering · production-grade patterns.
+*Design that survives production.*
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 📊 &nbsp; Industry & Era Analysis
-Where each region actually is on its adoption curve. History-first extrapolation, not vibes-based prediction.
+### 🤝 &nbsp; Business Development
+**BD · 商务拓展**
+Deal shaping · pipeline development · partner strategy · executive-level relationship building.
+*Deals close on trust, not decks.*
+
+</td>
+<td width="33%" valign="top">
+
+### 🚀 &nbsp; Product Delivery
+**PD · 产品交付**
+End-to-end product management · team leadership · roadmap ownership · enterprise deployment.
+*Ship the thing, not the deck.*
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🎓 &nbsp; Teaching & Enablement
-Curriculum design · workshops · executive briefings · student-first learning. Clarity is the only KPI.
+### 🎯 &nbsp; Strategic Advisory
+**战略咨询**
+C-suite briefings · adoption strategy · industry & era scanning · cross-region comparison.
+*Cut the noise, name the crucial call.*
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🧩 &nbsp; AI Method & Delivery Patterns
-Reusable methodology, schema-first knowledge, agent-consumable context. Build once, apply many.
+### 🎓 &nbsp; Teaching & Enablement
+**培训赋能**
+Curriculum design · workshops · executive education · hands-on labs · bilingual (中/EN).
+*Clarity is the only KPI.*
+
+</td>
+<td width="33%" valign="top">
+
+### 🛠️ &nbsp; Builder / Prototyping
+**工匠 · 快速原型**
+Single-file HTML tools · opinionated design · evidence-based iteration.
+*Real code, not slogans.*
 
 </td>
 </tr>
@@ -57,14 +88,16 @@ Reusable methodology, schema-first knowledge, agent-consumable context. Build on
 
 <div align="center">
 
-| Repository | Kind | Status |
-| :--- | :--- | :---: |
-| **`era-transformer`** &nbsp; · &nbsp; *Historical wave analysis · 10-year projection* | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
-| **`chq-brand-sites`** &nbsp; · &nbsp; *Personal brand pages · 3RBeauty · KUAKUA* | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
-| **`ai-method-notes`** &nbsp; · &nbsp; *Personal notes on AI method, architecture patterns* | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
-| **`chq-teaching`** &nbsp; · &nbsp; *Learning materials · CC BY-NC 4.0* | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
+| Repository | Capability | Kind | Status |
+| :--- | :---: | :--- | :---: |
+| **`era-transformer`** &nbsp; · &nbsp; *Historical wave analysis · 10-year projection · global vs China vs APAC* | 🎯 Advisory | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
+| **`chq-brand-sites`** &nbsp; · &nbsp; *Founder brand pages · 3RBeauty · KUAKUA* | 🛠️ Builder | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
+| **`ai-arch-patterns`** &nbsp; · &nbsp; *Reusable enterprise Gen-AI architecture blueprints* | 🏛️ Architecture | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
+| **`chq-teaching`** &nbsp; · &nbsp; *Curriculum & workshop materials · bilingual · CC BY-NC 4.0* | 🎓 Enablement | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
+| **`deal-playbooks`** &nbsp; · &nbsp; *Personal notes on Gen-AI deal shaping & partner strategy* | 🤝 BD | 🔒 Private | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
+| **`pd-runbooks`** &nbsp; · &nbsp; *Product-delivery runbooks · team structure · roadmap patterns* | 🚀 PD | 🔒 Private | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
 
-*Personal-brand work only. Client engagements and any employer-related work remain elsewhere and are not represented here.*
+*Personal-brand work only. Employer work and any client engagements remain elsewhere and are not represented here.*
 
 </div>
 
@@ -96,10 +129,24 @@ Reusable methodology, schema-first knowledge, agent-consumable context. Build on
 **Direct**
 [chq.ai@outlook.com](mailto:chq.ai@outlook.com)
 
+**Language**
+中文 · English
+
+**Base**
+Asia-Pacific · Global reach
+
 </td>
 <td width="70%" valign="top">
 
-For **CHQ AI Hub** projects — personal brand collaborations, teaching bookings, speaking engagements, and independent AI work. This account is my personal brand and is not affiliated with any employer.
+**CHQ AI Hub is Richard's personal brand.** Reach out here for:
+
+- 🎓 &nbsp; Teaching, workshops, executive briefings, curriculum design
+- 🎯 &nbsp; Strategic advisory conversations · era analysis · adoption strategy
+- 🎤 &nbsp; Speaking engagements, panels, industry keynotes
+- 🛠️ &nbsp; Personal-brand collaborations · joint content · co-authoring
+- 🌐 &nbsp; Long-horizon partnerships aligned with a builder-educator identity
+
+*This account is my personal brand and is independent of any employer. It is not a channel for employer-related business inquiries; those should go through the appropriate employer channels.*
 
 </td>
 </tr>

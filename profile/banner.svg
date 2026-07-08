@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="CHQ AI Hub · Richard Chen · Independent AI Builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="CHQ AI Hub · Richard Chen · Enterprise Gen-AI Solutions Architect · BD · PD">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#03030a"/>
@@ -124,19 +124,25 @@
   </text>
 
   <!-- English identity — personal brand, no employer -->
-  <text x="600" y="288" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12"
-        text-anchor="middle" fill="#a6c8ff" letter-spacing="6">
-    RICHARD CHEN · 陳宏强 · INDEPENDENT AI BUILDER
+  <text x="600" y="283" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12"
+        text-anchor="middle" fill="#a6c8ff" letter-spacing="5">
+    RICHARD CHEN · 陳宏强 · ENTERPRISE Gen-AI SOLUTIONS ARCHITECT
+  </text>
+
+  <!-- Six-hex capability line -->
+  <text x="600" y="305" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10"
+        text-anchor="middle" fill="#8b8ba0" letter-spacing="7">
+    ARCHITECTURE · BD · PD · ADVISORY · ENABLEMENT · BUILDING
   </text>
 
   <!-- Separator line -->
-  <line x1="500" y1="315" x2="700" y2="315" stroke="rgba(255,184,77,0.4)" stroke-width="1"/>
-  <circle cx="600" cy="315" r="2.5" fill="#FFB84D">
+  <line x1="500" y1="325" x2="700" y2="325" stroke="rgba(255,184,77,0.4)" stroke-width="1"/>
+  <circle cx="600" cy="325" r="2.5" fill="#FFB84D">
     <animate attributeName="opacity" values="1;.4;1" dur="2.5s" repeatCount="indefinite"/>
   </circle>
 
   <!-- Copyright -->
-  <text x="600" y="345" font-family="'JetBrains Mono', monospace" font-size="10"
+  <text x="600" y="355" font-family="'JetBrains Mono', monospace" font-size="10"
         text-anchor="middle" fill="#8b8ba0" letter-spacing="4">
     © 2026 · ALL RIGHTS RESERVED · CHQ.AI@OUTLOOK.COM
   </text>
