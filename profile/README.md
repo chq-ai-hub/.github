@@ -195,7 +195,7 @@ MIT · Apache-2.0 · CC BY-NC 4.0
 
 <sub>
 
-**© 2026 Richard Chen (Chen Hongqiang · 陳宏强)** · All Rights Reserved
+**© 2026 Richard Chen** · All Rights Reserved
 
 This organization represents Richard Chen's personal brand only. All content, opinions, and materials here are Richard's own and are independent of any employer or affiliate.
 
