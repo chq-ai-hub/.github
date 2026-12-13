@@ -91,7 +91,7 @@ Single-file HTML tools · opinionated design · evidence-based iteration.
 | Repository | Capability | Kind | Status |
 | :--- | :---: | :--- | :---: |
 | **`era-transformer`** &nbsp; · &nbsp; *Historical wave analysis · 10-year projection · global vs China vs APAC* | 🎯 Advisory | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
-| **`chq-brand-sites`** &nbsp; · &nbsp; *Founder brand pages · 3RBeauty · KUAKUA* | 🛠️ Builder | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
+| **`chq-brand-sites`** &nbsp; · &nbsp; *Founder brand pages · CHQ brand microsites* | 🛠️ Builder | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
 | **`ai-arch-patterns`** &nbsp; · &nbsp; *Reusable enterprise Gen-AI architecture blueprints* | 🏛️ Architecture | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
 | **`chq-teaching`** &nbsp; · &nbsp; *Curriculum & workshop materials · bilingual · CC BY-NC 4.0* | 🎓 Enablement | 🌐 Public | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
 | **`deal-playbooks`** &nbsp; · &nbsp; *Personal notes on Gen-AI deal shaping & partner strategy* | 🤝 BD | 🔒 Private | ![status](https://img.shields.io/badge/coming-soon-6b7280?style=flat-square) |
